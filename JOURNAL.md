@@ -1,8 +1,8 @@
-Solder fume extractor
+# Solder fume extractor
 
 
 
-Day 1 – 29.11.2026
+# Day 1 – 29.11.2026
 
 
 
@@ -18,5 +18,5 @@ Day 1 – 29.11.2026
 
 3\.    Next Steps / Design Plan: Planning to make the bottom cover detachable so the filters can be slid in for replacement and the fan can be easily installed.
 
-
+**Total time spent: 1 hour and 15 minutes**
 
