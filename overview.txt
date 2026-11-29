@@ -1,0 +1,27 @@
+			Shell
+	-------------------------------------------------
+	|						|	
+ARM --> Aktivkohlefilter   --> HEPA-Filter --> Fan --> out 
+LED					    RPM
+|					     |
+|					     |
+---------------------------------------------------> Microcontroller  
+							   |
+2x Potentiometer--------------------------------------------
+
+
+
+fan (https://www.amazon.de/Arctic-P12-Silent-Geh%C3%A4usel%C3%BCfter-statischen/dp/B07GSTMRFB/ref=sr_1_3?sr=8-3)
+
+120x120x 25
+
+HEPA-Filter 80x40x15
+
+Aktivkohlefilter 120x 120x5 
+
+
+
+https://www.amazon.de/LEZHISNUG-HEPA-Filter-Staubsauger-Ersatzfilter-Roboterstaubsauger/dp/B088NGNKFV/ref=sr_1_3?sr=8-3
+
+
+https://www.amazon.de/YAYODS-St%C3%BCck-Aktivkohlefilter-Matte-Luftfiltermatte/dp/B0DX71XMZP/ref=sr_1_5?__mk_de_DE=%C3%85M%C3%85%C5%BD%C3%95%C3%91&sr=8-5
