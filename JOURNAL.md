@@ -42,7 +42,7 @@ Last I created some holes for the heat inserts.
 
 Endresults:
 
-![3D-modell](3D-modell/03.12.20.26-body.png)
+![3D-modell](3D-modell/03.12.20.26-body.png.png)
 
 **Total time spent: 1 hour and 45 minutes**
 
