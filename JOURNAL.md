@@ -77,7 +77,7 @@ I made a sphere from which a cylinder is drawn down without filling so it can cl
 At first it was the Shell for the sphere way too big, but after some tries and fine tuning, I found the matching size.
 Right when I was about to test print, I realized there was no room for any airflow, and I forgot to add a place for cables. But that's a problem for the next time.
 
-![conector](Bilder/connector.png)
+![conector](Bilder/conector.png)
 
 
 **Total time spent: 1 hour and 38 minutes**
